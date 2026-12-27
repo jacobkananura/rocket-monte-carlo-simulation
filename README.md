@@ -26,7 +26,7 @@ The objective was to estimate the probability of achieving a target apogee of 2,
 
 ### Success Probability
 
-![Success Probability](Results/flight_trajectories.png)
+![Success Probability](Results/success_probability.png)
 
 ## Technologies
 
