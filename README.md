@@ -26,10 +26,7 @@ The objective was to estimate the probability of achieving a target apogee of 2,
 
 ### Success Probability
 
-Mean: 675.4m or 2215.9ft
-Below 610 m (2000 ft): 4.9%
-Above 700 m (2300 ft): 26.6%
-68.5% within range
+![Success Probability](Results/flight_trajectories.png)
 
 ## Technologies
 
